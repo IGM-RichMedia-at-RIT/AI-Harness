@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Harness</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/client.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>AI Harness</h1>
+    <p>Model: {{model}} on RIT's GenAI server</p>
+  </header>
+  <main>
+    <section id="chat">
+      <div id="log"></div>
+      <form id="chatForm">
+        <textarea id="message" rows="3" placeholder="Describe some domos. Enter sends, Shift+Enter is a new line."></textarea>
+        <button type="submit" id="sendButton">Send</button>
+      </form>
+    </section>
+    <aside id="domoPanel">
+      <h2>Domos</h2>
+      <ul id="domoList"></ul>
+      <button type="button" id="resetButton">Reset</button>
+    </aside>
+  </main>
+</body>
+</html>
